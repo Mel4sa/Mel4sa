@@ -1,14 +1,5 @@
 # HAKKIMDA
-🎓 Sakarya Üniversitesi Bilişim Sistemleri Mühendisliği 4. sınıf öğrencisiyim.<br/>
-📱 iOS mobil uygulama geliştirme üzerine çalışıyor, Swift ile projeler geliştiriyorum.<br/>
-💻 Daha önce web tabanlı projeler üzerinde çalışarak farklı teknolojilerle tecrübe edindim.<br/>
-📖 Şu anda bitirme tezim için React öğreniyor ve frontend geliştirme alanında kendimi geliştiriyorum.<br/>
-
-🔍 İlgi Alanlarım:<br/>
-• iOS & Swift <br/>
-• React & Web Geliştirme <br/>
-• Mobil & Web entegrasyonu <br/>
-• Kullanıcı odaklı arayüz tasarımı <br/>
+🎓 Sakarya Üniversitesi Bilişim Sistemleri Mühendisliğinden mezunum.<br/>
 
 ## SOSYAL MEDYA
 <p align="left">
